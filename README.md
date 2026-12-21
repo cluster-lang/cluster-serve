@@ -1,5 +1,7 @@
 # `cluster-serve` v2.0.0
 
+> **Status:** This project is under active development — new features will be continuously added over time, and it is **ready for testing and real-world use**.
+
 A fast, zero-dependency, pure-Cluster **Concurrent `epoll` HTTP/1.1 Static, Streaming, SPA, Upload & CGI Web Server** compiled into a single **139 KB** native Linux binary (**237 KB** standalone Windows `.exe`, plus `arm64-apple-darwin` object).
 
 ---
