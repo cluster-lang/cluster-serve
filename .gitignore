@@ -1,0 +1,6 @@
+bin/cluster-serve
+bin/cluster-serve-clil
+bin/cluster-serve.exe
+tests/out/
+*.o
+*.tmp
